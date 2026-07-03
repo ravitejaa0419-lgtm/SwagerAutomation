@@ -1,0 +1,14 @@
+12:02:31.046 [main] DEBUG api.test.StoreTests - debugging.....
+12:02:34.480 [main] INFO  api.test.StoreTests - *******Create Store OrderID *********************
+12:02:35.957 [main] INFO  api.test.StoreTests - *******Successfuly Created Order id  *********************
+12:02:35.970 [main] INFO  api.test.StoreTests - *******Get Store OrderID *********************
+12:02:37.141 [main] INFO  api.test.StoreTests - *******Successfuly Got Order id  *********************
+12:02:37.149 [main] INFO  api.test.StoreTests - *******Delete Store OrderID *********************
+12:02:38.294 [main] INFO  api.test.StoreTests - *******Successfuly Got Deleted Order id  *********************
+12:06:01.832 [main] DEBUG api.test.StoreTests - debugging.....
+12:06:05.387 [main] INFO  api.test.StoreTests - *******Create Store OrderID *********************
+12:06:07.455 [main] INFO  api.test.StoreTests - *******Successfuly Created Order id  *********************
+12:06:07.458 [main] INFO  api.test.StoreTests - *******Get Store OrderID *********************
+12:06:08.664 [main] INFO  api.test.StoreTests - *******Successfuly Got Order id  *********************
+12:06:08.668 [main] INFO  api.test.StoreTests - *******Delete Store OrderID *********************
+12:06:09.924 [main] INFO  api.test.StoreTests - *******Successfuly Got Deleted Order id  *********************

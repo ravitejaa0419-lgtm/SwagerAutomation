@@ -1,5 +1,8 @@
 package api.test;
 
+import org.testng.annotations.Test;
+import org.testng.annotations.BeforeClass;
+import org.testng.AssertJUnit;
 import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.LogManager;
 import org.joda.time.Instant;
@@ -49,7 +52,7 @@ public class StoreTests {
 	{
 		Response response = StoreEndPoints.get_store_inventory();
 		response.then().log().all();
-		Assert.assertEquals(response.getStatusCode(), 200);
+		AssertJUnit.assertEquals(response.getStatusCode(), 200);
 	}
 	
 	
@@ -60,7 +63,7 @@ public class StoreTests {
 		logger.info("*******Create Store OrderID *********************");
 		Response response = StoreEndPoints.create_store_order_id(storePayload);
 		response.then().log().all();
-		Assert.assertEquals(response.getStatusCode(), 200);
+		AssertJUnit.assertEquals(response.getStatusCode(), 200);
 		logger.info("*******Successfuly Created Order id  *********************");
 	}
 	
@@ -70,7 +73,7 @@ public class StoreTests {
 		logger.info("*******Get Store OrderID *********************");
 		Response response = StoreEndPoints.get_created_order_id(this.storePayload.getId());
 		response.then().log().all();
-		Assert.assertEquals(response.getStatusCode(), 200);
+		AssertJUnit.assertEquals(response.getStatusCode(), 200);
 		logger.info("*******Successfuly Got Order id  *********************");
 		
 	}
@@ -81,7 +84,7 @@ public class StoreTests {
 		logger.info("*******Delete Store OrderID *********************");
 		Response response = StoreEndPoints.delete_store_order_id(this.storePayload.getId());
 		response.then().log().all();
-		Assert.assertEquals(response.getStatusCode(), 200);
+		AssertJUnit.assertEquals(response.getStatusCode(), 200);
 		logger.info("*******Successfuly Got Deleted Order id  *********************");
 	}
 }
